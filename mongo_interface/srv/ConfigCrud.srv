@@ -1,0 +1,6 @@
+string config_name
+string json_data
+---
+bool success
+string message
+string json_response
